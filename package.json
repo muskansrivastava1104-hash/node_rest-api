@@ -1,7 +1,7 @@
 {
   "name": "app",
   "version": "1.0.0",
-  "description": "",
+  "description": "\"# node_rest-api\"",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -12,5 +12,13 @@
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muskansrivastava1104-hash/node_rest-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/muskansrivastava1104-hash/node_rest-api/issues"
+  },
+  "homepage": "https://github.com/muskansrivastava1104-hash/node_rest-api#readme"
 }
